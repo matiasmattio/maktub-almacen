@@ -1,0 +1,7 @@
+streamlit
+pandas
+pyodbc
+opencv-python-headless
+av
+pyzbar
+streamlit-webrtc
